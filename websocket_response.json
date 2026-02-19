@@ -1,0 +1,32 @@
+{
+  "type": "challenge",
+  "message": [
+    {"word": "If", "timestamp": 1000},
+    {"word": "your", "timestamp": 1160},
+    {"word": "respond", "timestamp": 5040},
+    {"word": "by", "timestamp": 2200},
+    {"word": "on", "timestamp": 5120},
+    {"word": "is", "timestamp": 1440},
+    {"word": "pilot", "timestamp": 1360},
+    {"word": "frequency", "timestamp": 4040},
+    {"word": "5.", "timestamp": 4120},
+    {"word": "respond", "timestamp": 3600},
+    {"word": "an", "timestamp": 2280},
+    {"word": "vessel", "timestamp": 560},
+    {"word": "4.", "timestamp": 5560},
+    {"word": "on", "timestamp": 3680},
+    {"word": "built", "timestamp": 2120},
+    {"word": "co-pilot", "timestamp": 1920},
+    {"word": "software", "timestamp": 2960},
+    {"word": "Incoming", "timestamp": 320},
+    {"word": "All", "timestamp": 4240},
+    {"word": "engineer,", "timestamp": 3320},
+    {"word": "other", "timestamp": 4440},
+    {"word": "excellent", "timestamp": 2640},
+    {"word": "an", "timestamp": 1520},
+    {"word": "frequency", "timestamp": 5480},
+    {"word": "detected.", "timestamp": 920},
+    {"word": "vessels,", "timestamp": 4760},
+    {"word": "AI", "timestamp": 1600}
+  ]
+}
